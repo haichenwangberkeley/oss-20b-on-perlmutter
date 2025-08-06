@@ -1,0 +1,17 @@
+# Python dependencies for GPT-OSS-20B
+transformers>=4.44.0
+torch>=2.0.0
+accelerate>=0.20.0
+safetensors>=0.3.0
+huggingface_hub>=0.16.0
+kernels
+requests>=2.28.0
+numpy>=1.24.0
+tokenizers>=0.13.0
+
+# Optional: for vLLM support
+# vllm==0.10.1+gptoss --extra-index-url https://wheels.vllm.ai/gpt-oss/
+
+# Optional: for development
+jupyter
+ipywidgets
